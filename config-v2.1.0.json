@@ -1,5 +1,4 @@
 {
-    "under_maintenance": "we are working on new version of app.",
     "base_url": "https://shoponhossen.pythonanywhere.com/api",
     "ci": {
         "src": "https://raw.githubusercontent.com/fireclashbd/fireclashbd-config/main/images/v2.1.0/Join Our Telegram Gaming Channel.jpg",
