@@ -1,10 +1,10 @@
 {
     "base_url": "https://shoponhossen.pythonanywhere.com/api",
     "ci": {
-        "src": "https://raw.githubusercontent.com/fireclashbd/fireclashbd-config/main/images/v2.1.0/Join Our Telegram Gaming Channel.jpg",
-        "url": "https://t.me/fireclashbd",
-        "title": "JOIN NOW",
-        "subtitle": "Enjoy Exclusive Offers, Tournaments, Events ETC."
+        "src": "https://raw.githubusercontent.com/fireclashbd/fireclashbd-config/main/images/v3.0.0/Fire Clash BD Update Now.png",
+        "url": "https://fireclashbd.github.io/",
+        "title": "UPDATE NOW",
+        "subtitle": "Update the App version to latest one, this no longer work."
     },
     "start_message": "⚠️ টুর্নামেন্টে অংশ নেওয়ার আগে Description থেকে সকল নিয়ম ভালোভাবে পড়ে নিন।\n\n💰 জয়ী হলে প্রাইজ মানি নির্ধারিত সময়ের মধ্যে প্রদান করা হবে।\n\n🚫 নিজে বা নিজের টিমমেট কোনো ধরনের হ্যাক ব্যবহার করলে অ্যাকাউন্ট ব্যান করা হবে।\n\n❤️ ধন্যবাদ আমাদের সাথে থাকার জন্য, শুভকামনা!",
     "customer_support": "https://t.me/shopon_hossen",
