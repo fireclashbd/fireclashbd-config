@@ -1,7 +1,7 @@
 {
     "base_url": "https://shoponhossen.pythonanywhere.com/api",
     "ci": {
-        "src": "https://raw.githubusercontent.com/fireclashbd/fireclashbd-config/main/images/v3.0.0/Fire Clash BD Update Now.png",
+        "src": "https://raw.githubusercontent.com/fireclashbd/fireclashbd-config/main/images/Fire Clash BD Update Now.png",
         "url": "https://fireclashbd.github.io/",
         "title": "UPDATE NOW",
         "subtitle": "Update the App version to latest one, this no longer work."
